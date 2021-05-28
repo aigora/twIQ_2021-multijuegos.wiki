@@ -14,7 +14,7 @@ El objetivo de nuestro equipo ha sido presentar un programa que permita entreten
 ***
 Librerías:
 
-> ![Librerias](https://github.com/aigora/twIQ_2021-multijuegos/blob/master/Librerias.PNG)
+> ![Librerias](https://github.com/aigora/twIQ_2021-multijuegos/tree/master/Wiki%20Fotos)
 * **<stdio.h>**:  Introduce las funciones de entrada/salida de datos entre el programa y el teclado o pantalla respectivamente. También contiene definiciones de macros y constantes.
 * **<stdio.h>**:  Introduce las funciones de entrada/salida de datos entre el programa y el teclado o pantalla respectivamente.
 * **<stdio.h>**:  Introduce las funciones de entrada/salida de datos entre el programa y el teclado o pantalla respectivamente.
