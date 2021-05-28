@@ -16,8 +16,10 @@ Librerías:
 
 > ![Librerias](https://github.com/aigora/twIQ_2021-multijuegos/blob/master/Wiki%20Fotos/Librerias.PNG)
 * **<stdio.h>**:  Introduce las funciones de entrada/salida de datos entre el programa y el teclado o pantalla respectivamente. También contiene definiciones de macros y constantes.
-* **<stdio.h>**:  Introduce las funciones de entrada/salida de datos entre el programa y el teclado o pantalla respectivamente.
-* **<stdio.h>**:  Introduce las funciones de entrada/salida de datos entre el programa y el teclado o pantalla respectivamente.
-
+* **<stdlib.h>**:  Permite la asignación dinámica de memoria mediante funciones especiales. Además de otros comandos de ordenación, control de procesos y búsqueda.
+* **<string.h>**:  Incluye funciones de manejo común de cadenas de caracteres, como copiar, cambiar caracteres o comparar cadenas.
 
 ***
+Estructuras:
+> ![Estructura](https://github.com/aigora/twIQ_2021-multijuegos/blob/master/Wiki%20Fotos/Estructuras.PNG)
+En la estructura se almacenan los datos de cada jugador introducido durante la partida. Almacena el nombre, el número dede partidas jugadas totales y a cada juego y las victorias logradas.
