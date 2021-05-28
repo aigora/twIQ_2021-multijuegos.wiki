@@ -13,9 +13,9 @@ El objetivo de nuestro equipo ha sido presentar un programa que permita entreten
 **ESTRUCTURA PROGRAMA**
 ***
 Librerías:
-![Librerias](https://github.com/aigora/twIQ_2021-multijuegos/blob/master/Librerias.PNG)
-***
 
+> ![Librerias](https://github.com/aigora/twIQ_2021-multijuegos/blob/master/Librerias.PNG)
+* **<stdio.h>**:  Introduce las funciones de entrada/salida de datos entre el programa y el teclado o pantalla respectivamente.
 
 
 ***
