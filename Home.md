@@ -13,7 +13,7 @@ El objetivo de nuestro equipo ha sido presentar un programa que permita entreten
 **ESTRUCTURA PROGRAMA**
 ***
 Librerías:
-https://github.com/aigora/twIQ_2021-multijuegos/blob/c1bf00bd72b5e5c93304cbd6b6c20f4c6049ae7e/Librerias.PNG
+![Librerias](https://github.com/aigora/twIQ_2021-multijuegos/blob/master/Librerias.PNG)
 ***
 
 
