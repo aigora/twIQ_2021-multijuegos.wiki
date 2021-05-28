@@ -13,7 +13,7 @@ El objetivo de nuestro equipo ha sido presentar un programa que permita entreten
 **ESTRUCTURA PROGRAMA**
 ***
 Librerías:
-
+![](Librerias.PNG)
 ***
 
 
