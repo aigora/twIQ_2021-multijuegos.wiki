@@ -1,1 +1,1 @@
-Welcome to the twIQ_2021-multijuegos wiki!
+Bienvenido a la wiki de nuestro programa, aquí encontraras toda la información sobre como lo hemos desarrollado. ¡Esperamos que lo disfrutes!
